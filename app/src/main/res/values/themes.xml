@@ -1,0 +1,41 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Lbsplatformapp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+    </style>
+
+    <!--匹配设置里面的高对比度-->
+    <style name="Theme.MyApp.HighContrast" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 基础背景 -->
+        <item name="android:colorBackground">#000000</item>
+        <item name="colorSurface">#000000</item>
+
+        <!-- 文本颜色 -->
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorOnBackground">#FFFFFF</item>
+
+        <!-- 按钮 -->
+        <item name="colorPrimary">#FFFFFF</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <!-- 边框更明显 -->
+        <item name="materialCardViewStyle">@style/HighContrastCard</item>
+    </style>
+
+    <style name="HighContrastCard" parent="Widget.MaterialComponents.CardView">
+        <item name="strokeColor">#FFFFFF</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+
+</resources>

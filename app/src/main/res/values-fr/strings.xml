@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">Plateforme de services locaux</string>
+    <string name="personalProfile">Profil personnel</string>
+    <string name="nickName">Surnom</string>
+    <string name="contactNumber">Téléphone المحمول</string>
+    <string name="familyAddress">Adresse du domicile</string>
+    <string name="workAddress">Adresse du travail</string>
+    <string name="languagePreference">Préférence de langue</string>
+    <string name="saveProfile">Enregistrer le profil</string>
+
+    <string name="OrderBy">Trier par</string>
+    <string name="highContrast">Contraste élevé</string>
+    <string name="fontSize">Taille de police</string>
+    <string name="smallFont">Petite</string>
+    <string name="mediumFont">Moyenne</string>
+    <string name="largeFont">Grande</string>
+    <string name="rating">Note</string>
+    <string name="goBack">Retour</string>
+    <string name="myFavourites">Mes favoris</string>
+    <string name="clearAll">Effacer toutes les données</string>
+    <string name="notAddFavourites">Aucun favori ajouté</string>
+    <string name="localServicePlatform">Plateforme de services locaux</string>
+    <string name="email">E-mail</string>
+    <string name="password">Mot de passe</string>
+    <string name="login">Connexion</string>
+    <string name="register">Inscription</string>
+    <string name="home">Accueil</string>
+    <string name="map">Carte</string>
+    <string name="help">Aide</string>
+    <string name="settings">Paramètres</string>
+    <string name="welcomeWords">Bienvenue sur notre plateforme de services locaux</string>
+    <string name="whatCanDo">Ici, vous pouvez consulter les services à proximité, enregistrer des commerçants, soumettre des avis, et plus encore.</string>
+    <string name="startExperince">Commencer</string>
+    <string name="address">Adresse</string>
+    <string name="category">Catégorie</string>
+    <string name="latLot">Latitude/longitude</string>
+    <string name="phone">Téléphone</string>
+    <string name="website">Site web</string>
+    <string name="addFavourite">Ajouter aux favoris</string>
+    <string name="serviceName">Nom du service</string>
+    <string name="hourTime">Horaires</string>
+    <string name="phoneContact">Contact téléphonique</string>
+    <string name="appoinment">Rendez-vous</string>
+    <string name="openWebsite">Ouvrir le site web</string>
+    <string name="addOrCancelFavourites">Ajouter/retirer des favoris</string>
+    <string name="helpful">Utile</string>
+    <string name="notHelpFul">Pas utile</string>
+    <string name="introduction">Présentation du service</string>
+    <string name="feedback">Retour</string>
+    <string name="addFeedBack">Veuillez ajouter votre retour</string>
+    <string name="submitFeedBack">Envoyer</string>
+
+    <string name="howToFindService">1. Comment trouver des services à proximité</string>
+    <string name="howToFindServiceDetail">• Après l’ouverture de la page d’accueil, le système recommandera automatiquement des restaurants, des services ménagers, de réparation, etc., en fonction de votre position actuelle. • Vous pouvez aussi passer à l’onglet Carte pour voir les marqueurs sur la carte et appuyer dessus pour afficher les détails.</string>
+
+    <string name="weightAndPerfs">2. Ajuster les priorités de recommandation et les préférences</string>
+    <string name="weightAndPerfsDetail">• Sur la page « Paramètres », vous pouvez choisir des modes de tri comme priorité à la distance, à la note ou à la popularité. • Vous pouvez aussi sélectionner les types de services à afficher en priorité (p. ex. services de proximité, services publics), et le système les favorisera dans les recommandations.</string>
+
+    <string name="favouriteOrRatingOrReservation">3. Favoris, notes et réservations</string>
+    <string name="favouriteOrRatingOrReservationDetail">• Vous pouvez appuyer sur le bouton « Favori » dans la page de détails pour ajouter des services fréquemment utilisés à vos favoris.\n• Après une transaction, vous pouvez noter le service et écrire un avis pour aider les autres utilisateurs.\n• Si vous avez besoin d’un rendez-vous, vous pouvez remplir le formulaire de réservation sur la page de détails ou être redirigé vers le site officiel du commerçant en un clic.</string>
+
+    <string name="feekBackEntrance">Si vous rencontrez des problèmes pendant l’utilisation, veuillez nous en informer sur la page de retour afin que nous puissions l’améliorer.</string>
+    <string name="searchServiceOrAddress">Rechercher un service ou une adresse</string>
+    <string name="dinning">Restauration</string>
+    <string name="houseKeeping">Ménage</string>
+    <string name="repaire">Réparation</string>
+    <string name="medical">Médical</string>
+    <string name="filterService">Filtrer les services</string>
+    <string name="noServiceData">Aucune donnée de service</string>
+    <string name="distance">Distance</string>
+
+    <string name="quitSystem">Système de sortie</string>
+    <string name="user_guide">Utilisez l\'assistant</string>
+    <string name="download">télécharger</string>
+</resources>

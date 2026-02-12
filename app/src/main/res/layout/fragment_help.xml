@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollHelp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+    <!--点击底部帮助选项，进入的详情介绍页面-->
+    <LinearLayout
+        android:id="@+id/layoutHelpRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <!--标题：使用指南-->
+        <TextView
+            android:id="@+id/tvHelpTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingBottom="12dp"
+            android:text="@string/user_guide"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+        <!--如何查找附近服务 -->
+        <TextView
+            android:id="@+id/tvSection1Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:paddingBottom="4dp"
+            android:text="@string/howToFindService"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSection1Content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/howToFindServiceDetail"
+            android:textSize="14sp" />
+
+        <!--推荐权重与服务偏好-->
+        <TextView
+            android:id="@+id/tvSection2Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"
+            android:text="@string/weightAndPerfs"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSection2Content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/weightAndPerfsDetail"
+            android:textSize="14sp" />
+
+        <!--收藏、评价与预约 -->
+        <TextView
+            android:id="@+id/tvSection3Title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="12dp"
+            android:paddingBottom="4dp"
+            android:text="@string/favouriteOrRatingOrReservation"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSection3Content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:lineSpacingExtra="2dp"
+            android:text="@string/favouriteOrRatingOrReservationDetail"
+            android:textSize="14sp" />
+
+        <!-- 反馈入口提示 -->
+        <TextView
+            android:id="@+id/tvFeedbackHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="16dp"
+            android:text="@string/feekBackEntrance"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,74 @@
+<resources>
+    <string name="app_name">本地生活服务平台</string>
+    <string name="personalProfile">个人资料</string>
+    <string name="nickName">昵称</string>
+    <string name="contactNumber">手机号码</string>
+    <string name="familyAddress">家庭地址</string>
+    <string name="workAddress">工作地址</string>
+    <string name="languagePreference">语言偏好</string>
+    <string name="saveProfile">保存资料</string>
+
+    <string name="OrderBy">排序方式</string>
+    <string name="highContrast">高对比度</string>
+    <string name="fontSize">字体大小</string>
+    <string name="smallFont">小</string>
+    <string name="mediumFont">中</string>
+    <string name="largeFont">大</string>
+    <string name="rating">评分</string>
+    <string name="goBack">返回</string>
+    <string name="myFavourites">我的收藏</string>
+    <string name="clearAll">清除所有数据</string>
+    <string name="notAddFavourites">暂无收藏</string>
+    <string name="localServicePlatform">本地服务平台</string>
+    <string name="email">邮箱</string>
+    <string name="password">密码</string>
+    <string name="login">登录</string>
+    <string name="register">注册</string>
+    <string name="home">首页</string>
+    <string name="map">地图</string>
+    <string name="help">帮助</string>
+    <string name="settings">设置</string>
+    <string name="welcomeWords">欢迎使用本地生活服务平台</string>
+    <string name="whatCanDo">在这里你可以查看附近服务、收藏商家、提交评价等。</string>
+    <string name="startExperince">开始体验</string>
+    <string name="address">地址</string>
+    <string name="category">类别</string>
+    <string name="latLot">纬度/经度</string>
+    <string name="phone">电话</string>
+    <string name="website">网站</string>
+    <string name="addFavourite">添加收藏</string>
+    <string name="serviceName">服务名称</string>
+    <string name="hourTime">营业时间</string>
+    <string name="phoneContact">联系电话</string>
+    <string name="appoinment">预约</string>
+    <string name="openWebsite">打开网站</string>
+    <string name="addOrCancelFavourites">添加/取消收藏</string>
+    <string name="helpful">有帮助</string>
+    <string name="notHelpFul">没帮助</string>
+    <string name="introduction">服务介绍</string>
+    <string name="feedback">反馈</string>
+    <string name="addFeedBack">请填写你的反馈</string>
+    <string name="submitFeedBack">提交反馈</string>
+
+    <string name="howToFindService">1. 如何查找附近服务</string>
+    <string name="howToFindServiceDetail">• 打开首页后，系统会根据你当前位置自动推荐附近的餐饮、家政、维修等服务。• 你也可以切换到地图页，在地图上查看服务点标记，点击标记可查看详细信息。</string>
+
+    <string name="weightAndPerfs">2. 调整推荐权重与服务偏好</string>
+    <string name="weightAndPerfsDetail">• 在“设置”页面，你可以选择按距离优先、评分优先或热度优先等排序方式。• 你也可以选择优先展示的服务类型（如便民服务、公共服务等），系统推荐时会优先考虑这些类别。</string>
+
+    <string name="favouriteOrRatingOrReservation">3. 收藏、评分与预约</string>
+    <string name="favouriteOrRatingOrReservationDetail">• 你可以在服务详情页点击“收藏”按钮，将常用服务加入收藏。\n• 完成服务后，你可以进行评分并撰写评价，帮助其他用户做出更好的选择。\n• 如需预约，你可以在详情页填写预约表单，或一键跳转至商家官网。</string>
+
+    <string name="feekBackEntrance">如果你在使用过程中遇到任何问题，请在反馈页面告诉我们，我们会持续优化。</string>
+    <string name="searchServiceOrAddress">搜索服务名称或地址</string>
+    <string name="dinning">餐饮</string>
+    <string name="houseKeeping">家政</string>
+    <string name="repaire">维修</string>
+    <string name="medical">医疗</string>
+    <string name="filterService">筛选服务</string>
+    <string name="noServiceData">暂无服务数据</string>
+    <string name="distance">距离</string>
+    <string name="quitSystem">退出系统</string>
+    <string name="user_guide">使用向导</string>
+    <string name="download">下载</string>
+</resources>

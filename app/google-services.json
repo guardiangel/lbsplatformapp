@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "89901560878",
+    "project_id": "ottawaserviceapp",
+    "storage_bucket": "ottawaserviceapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:89901560878:android:4f3e15ad9734da15d31bbf",
+        "android_client_info": {
+          "package_name": "com.guiquansun.lbsplatformapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": ""
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
